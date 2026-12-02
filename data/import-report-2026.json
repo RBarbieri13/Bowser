@@ -14,7 +14,7 @@
     11,
     12
   ],
-  "completed_games": 178,
+  "completed_games": 179,
   "current_rookies": 220,
   "current_roster_rows": 965,
   "current_roster_teams": 32,
@@ -53,17 +53,17 @@
       "Malachi Fields"
     ]
   },
-  "game_drives": 3919,
-  "game_flow_events": 2375,
-  "game_team_segments": 2136,
+  "game_drives": 3940,
+  "game_flow_events": 2391,
+  "game_team_segments": 2148,
   "games": 272,
-  "games_with_play_by_play": 178,
-  "imported_at": "2026-11-30T20:16:00.659597+00:00",
+  "games_with_play_by_play": 179,
+  "imported_at": "2026-12-02T22:24:32.544497+00:00",
   "participation_available": false,
   "participation_note": "Play-level personnel participation is not published for 2026; segment snaps remain unknown.",
-  "player_game_segments": 20916,
-  "player_stat_rows": 4056,
-  "players": 995,
+  "player_game_segments": 21030,
+  "player_stat_rows": 4078,
+  "players": 996,
   "positions": [
     "C",
     "CB",
@@ -83,7 +83,7 @@
   ],
   "postseason_rows": 0,
   "postseason_weeks": [],
-  "regular_season_rows": 4844,
+  "regular_season_rows": 4870,
   "regular_season_weeks": [
     1,
     2,
@@ -98,60 +98,60 @@
     11,
     12
   ],
-  "rows": 4844,
+  "rows": 4870,
   "season": 2026,
   "snap_join_methods": {
     "exact_name_reviewed": 9,
-    "player_registry": 4832,
+    "player_registry": 4858,
     "reviewed_alias": 3
   },
-  "snap_rows": 4844,
+  "snap_rows": 4870,
   "snapshot_kind": "in_progress_season",
   "sources": {
     "depth_charts_2026": {
-      "bytes": 82398039,
+      "bytes": 82851579,
       "path": "data/raw/2026/depth_charts_2026.csv",
-      "sha256": "b98ef79b65b03584b432ffb558b960b7539d7f61c869967f880bed2142baca78",
+      "sha256": "cf7a36e15dd1bcbf6a2fb6f8cedda31cd92a3202eb7d70769cd43785e7be17be",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv"
     },
     "play_by_play": {
-      "bytes": 12471398,
+      "bytes": 12545296,
       "path": "data/raw/2026/play_by_play.csv.gz",
-      "sha256": "280f59b19bb7a802d1afd5c0b1953f302fd70cb4b565233ef4397a47fd359800",
+      "sha256": "25c39b2855bc4f8e7af500bbca424bbb5284941f94456c9ec81c56e0d478ffeb",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2026.csv.gz"
     },
     "player_stats": {
-      "bytes": 5507974,
+      "bytes": 5539986,
       "path": "data/raw/2026/player_stats.csv",
-      "sha256": "cba8455c570c0b6fa3f4872fa012ef00ef7d53e2d79f1f405ed3d3543325f9e5",
+      "sha256": "416eab2a5d9fafd42e74684c958abcdd466f8866911047d797c4057961d78a90",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
     },
     "players": {
-      "bytes": 7698195,
+      "bytes": 7698265,
       "path": "data/raw/2026/players.csv",
-      "sha256": "e2b87458866ba8ff00cd9dc2025c0bc707a2227a5f121ed908c68c836ee61c2e",
+      "sha256": "9f8c28d9bc004ee9ed5da016828e7261bfc021b1b3165919fad0c220e94cebb1",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv"
     },
     "roster_2026": {
-      "bytes": 992449,
+      "bytes": 989454,
       "path": "data/raw/2026/roster_2026.csv",
-      "sha256": "f43c510b2db777b4a8f94d12c695a385d6b0a85f614a37a0d57f6d4514986f6f",
+      "sha256": "c1e4043793214db6afdbdf435779b94698dd14bb1480358e766b9de9bebf326c",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv"
     },
     "schedules": {
-      "bytes": 2192604,
+      "bytes": 2193746,
       "path": "data/raw/2026/schedules.csv",
-      "sha256": "04fdc70c34d72976f67ee25d2d2b25b58d77f9f47623de21a705a0d045da88f4",
+      "sha256": "dae07e7440544d64342b4c6845b8b38d451084495a434e57b15e8927a5f4a0b0",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     "snap_counts": {
-      "bytes": 1495481,
+      "bytes": 1503913,
       "path": "data/raw/2026/snap_counts.csv",
-      "sha256": "915c6371cf5c13f93f43e6baf275381830713dc6220087a9910468ddf0b5e9ee",
+      "sha256": "0556d3c0200c6cce92d22c39157a7bc45cc8185c72784a48cbd854b33f256d6f",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/snap_counts/snap_counts_2026.csv"
     }
   },
-  "stat_rows_with_snap_match": 4056,
+  "stat_rows_with_snap_match": 4078,
   "unmatched_snap_player_ids_count": 2,
   "unmatched_snap_player_ids_sample": [
     "OkoyCJ00",
