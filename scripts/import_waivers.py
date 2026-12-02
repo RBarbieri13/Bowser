@@ -273,6 +273,17 @@ def parse_fantasypros_faab(page):
 
 
 def parse_rotoballer_faab(page):
+    def price(value, tier):
+        # Preserve the publisher's two explicitly labeled scoring ranges. Unknown
+        # prose still goes through the strict numeric parser and fails closed.
+        mixed = re.fullmatch(r'(\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?)%\s*'
+                             r'\(PPR, knock it down to (\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?)% in half\)', value)
+        if mixed:
+            primary = bid(mixed[1], tier=tier + ' (PPR)')
+            primary['alternatives'] = [bid(mixed[2], tier=tier + ' (half-PPR)')]
+            return primary
+        return bid(value, tier=tier)
+
     rows=[];pending=[];last=[]
     for line in page.lines:
         m=re.fullmatch(r'(.+?) \((QB|RB|WR|TE), ([A-Z]+)\) - \d+% rostered',line)
@@ -294,11 +305,11 @@ def parse_rotoballer_faab(page):
                 if len(pending)!=len(values):raise ValueError('RotoBaller grouped bids no longer align with player headings')
                 last=[]
                 for player,value in zip(pending,values):
-                    row=dict(player,bid=bid(value,tier='base'));rows.append(row);last.append(row)
+                    row=dict(player,bid=price(value,'base'));rows.append(row);last.append(row)
                 pending=[]
             elif last:
                 if len(last)!=len(values):raise ValueError('RotoBaller alternate tiers no longer align')
-                for row,value in zip(last,values):row['bid'].setdefault('alternatives',[]).append(bid(value,tier=b[1]))
+                for row,value in zip(last,values):row['bid'].setdefault('alternatives',[]).append(price(value,b[1]))
         elif pending: # Player headings must be contiguous and immediately followed by prices.
             pending=[]
         elif line.startswith('FAAB Waiver Wire Pickups - Defense'):last=[]

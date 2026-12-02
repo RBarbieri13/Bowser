@@ -12,6 +12,23 @@ spec=importlib.util.spec_from_file_location('waiver_import',ROOT/'scripts/import
 w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
 
 class WaiverImportTests(unittest.TestCase):
+    def test_rotoballer_scoring_ranges_remain_separate_and_unknown_prose_fails(self):
+        def article(value):
+            return w.Page(''.join(f'<h3>Player {i} (WR, TEN) - 20% rostered</h3>'
+                                  f'<p>FAAB Bid: {value if i == 0 else "1-2%"}</p>'
+                                  for i in range(15)))
+        rows = w.parse_rotoballer_faab(article('10-15% (PPR, knock it down to 6-8% in half)'))
+        primary = rows[0]['bid']; alternative = primary['alternatives'][0]
+        self.assertEqual((primary['low'], primary['high'], primary['tier']), (10, 15, 'base (PPR)'))
+        self.assertEqual((alternative['low'], alternative['high'], alternative['tier']), (6, 8, 'base (half-PPR)'))
+        self.assertEqual(primary['unit'], 'percent')
+        self.assertEqual(primary['budgetBasis'], 'unspecified')
+        self.assertEqual(rows[1]['bid']['tier'], 'base')
+        for unsupported in ['10-15% (maybe 20%)', '10-15% (PPR, knock it down to 6-8% in standard)',
+                            '10-15% (PPR, knock it down to 6-8% in half) extra']:
+            with self.subTest(unsupported=unsupported), self.assertRaises(ValueError):
+                w.parse_rotoballer_faab(article(unsupported))
+
     def setUp(self):
         self.payload=json.loads((ROOT/'data/waivers-2026-week2.json').read_text())
 
