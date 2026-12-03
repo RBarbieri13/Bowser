@@ -29,7 +29,9 @@ CREATE TABLE IF NOT EXISTS dfs_prices (
  player_id TEXT, salary INTEGER NOT NULL, projection REAL, record_json TEXT NOT NULL,
  PRIMARY KEY(capture_id,draft_kings_id)
 );
-CREATE INDEX IF NOT EXISTS dfs_player_lookup ON dfs_prices(player_id,capture_id);
+-- Every archive read starts with capture_id, covered by the primary key.
+-- Retire the unused player-first index without changing captured observations.
+DROP INDEX IF EXISTS dfs_player_lookup;
 CREATE TABLE IF NOT EXISTS dfs_slate_heads (slate_key TEXT PRIMARY KEY,capture_id TEXT NOT NULL REFERENCES dfs_captures(capture_id),observed_at TEXT NOT NULL);
 CREATE TABLE IF NOT EXISTS dfs_archive_meta (key TEXT PRIMARY KEY,value TEXT NOT NULL);
 INSERT OR REPLACE INTO dfs_archive_meta VALUES ('schema_version','2');
@@ -120,6 +122,7 @@ def _archive_snapshots(target, snapshots):
             shutil.copyfile(target, temporary)
         with sqlite3.connect(temporary) as db:
             had_heads = bool(db.execute("SELECT 1 FROM sqlite_master WHERE type='table' AND name='dfs_slate_heads'").fetchone())
+            compact_index = bool(db.execute("SELECT 1 FROM sqlite_master WHERE type='index' AND name='dfs_player_lookup'").fetchone())
             db.executescript(SCHEMA)
             if not had_heads:
                 db.execute("INSERT INTO dfs_slate_heads SELECT slate_key,capture_id,captured_at FROM (SELECT *,ROW_NUMBER() OVER(PARTITION BY slate_key ORDER BY captured_at DESC,capture_id DESC) AS priority FROM dfs_captures) WHERE priority=1")
@@ -157,12 +160,17 @@ def _archive_snapshots(target, snapshots):
             captures = db.execute('SELECT COUNT(*) FROM dfs_captures').fetchone()[0]
             rows = db.execute('SELECT COUNT(*) FROM dfs_prices').fetchone()[0]
             weeks = [dict(zip(('season','week'), r)) for r in db.execute('SELECT DISTINCT season,week FROM dfs_captures ORDER BY season,week')]
+        if compact_index:
+            # Reclaim the retired index only in the staged copy; failures leave
+            # the original archive and its immutable capture history intact.
+            db.execute('VACUUM')
+            assert db.execute('PRAGMA integrity_check').fetchone()[0] == 'ok'
         db.close()
-        if inserted or heads_changed or not target.exists():
+        if inserted or heads_changed or compact_index or not target.exists():
             with temporary.open('rb') as handle:
                 os.fsync(handle.fileno())
             os.replace(temporary, target)
-        return {'path': str(target), 'insertedCaptures': inserted, 'captures': captures, 'rows': rows, 'weeks': weeks, 'changed': bool(inserted or heads_changed), 'headsChanged': heads_changed}
+        return {'path': str(target), 'insertedCaptures': inserted, 'captures': captures, 'rows': rows, 'weeks': weeks, 'changed': bool(inserted or heads_changed or compact_index), 'headsChanged': heads_changed, 'retiredUnusedIndex': compact_index}
     finally:
         if db is not None:
             db.close()
