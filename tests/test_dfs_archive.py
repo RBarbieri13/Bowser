@@ -23,6 +23,28 @@ SNAPSHOT['contentFingerprint']=weekly.content_fingerprint(SNAPSHOT)
 SLATE=SNAPSHOT['slates']['2026-w2-dk-153427']
 
 class ArchiveTests(unittest.TestCase):
+    def test_retired_index_compaction_preserves_all_captures_and_record_order(self):
+        with tempfile.TemporaryDirectory() as temp:
+            path=Path(temp)/'archive.sqlite'
+            archive.archive_snapshots(path,[SNAPSHOT])
+            with closing(sqlite3.connect(path)) as db:
+                db.execute('CREATE INDEX dfs_player_lookup ON dfs_prices(player_id,capture_id)')
+                db.commit()
+                before={table:db.execute(f'SELECT * FROM {table} ORDER BY rowid').fetchall()
+                        for table in ('dfs_captures','dfs_prices','dfs_slate_heads','dfs_archive_meta')}
+            result=archive.archive_snapshots(path,[SNAPSHOT])
+            self.assertTrue(result['changed']);self.assertTrue(result['retiredUnusedIndex'])
+            self.assertEqual(result['insertedCaptures'],0)
+            with closing(sqlite3.connect(path)) as db:
+                self.assertFalse(db.execute("SELECT 1 FROM sqlite_master WHERE name='dfs_player_lookup'").fetchone())
+                for table,rows in before.items():
+                    self.assertEqual(db.execute(f'SELECT * FROM {table} ORDER BY rowid').fetchall(),rows)
+                plan=str(db.execute('EXPLAIN QUERY PLAN SELECT record_json FROM dfs_prices WHERE capture_id=?',('capture',)).fetchall())
+                self.assertIn('sqlite_autoindex_dfs_prices_1',plan)
+            compacted=path.read_bytes()
+            self.assertFalse(archive.archive_snapshots(path,[SNAPSHOT])['changed'])
+            self.assertEqual(path.read_bytes(),compacted)
+
     def test_idempotence_and_immutable_capture_versions(self):
         with tempfile.TemporaryDirectory() as temp:
             path=Path(temp)/'archive.sqlite'
