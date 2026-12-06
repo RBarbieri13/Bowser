@@ -59,7 +59,7 @@
   "game_team_segments": 2160,
   "games": 272,
   "games_with_play_by_play": 180,
-  "imported_at": "2026-12-05T13:57:48.995347+00:00",
+  "imported_at": "2026-12-06T14:07:15.799702+00:00",
   "participation_available": false,
   "participation_note": "Play-level personnel participation is not published for 2026; segment snaps remain unknown.",
   "player_game_segments": 21144,
@@ -111,9 +111,9 @@
   "snapshot_kind": "in_progress_season",
   "sources": {
     "depth_charts_2026": {
-      "bytes": 83535431,
+      "bytes": 83766455,
       "path": "data/raw/2026/depth_charts_2026.csv",
-      "sha256": "c5e005d039eb98875b9d32eb385f3cc01f0982d22420297f0fda1492a5f1c873",
+      "sha256": "48ec5d0b8cdd2b99eb49bafc50b4a4e6e7221aff34b981250c5215cd114d5136",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/depth_charts/depth_charts_2026.csv"
     },
     "play_by_play": {
@@ -125,25 +125,25 @@
     "player_stats": {
       "bytes": 5569195,
       "path": "data/raw/2026/player_stats.csv",
-      "sha256": "41c10a7d0d5a442e9136e19742feab958cc24a029856762557ba5a7c9a67ae8c",
+      "sha256": "53d8ec91ff63edadfe7961be3436d9802600a45d9da18df8247fd8945b9a9c24",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2026.csv"
     },
     "players": {
-      "bytes": 7697724,
+      "bytes": 7697743,
       "path": "data/raw/2026/players.csv",
-      "sha256": "fb14e7f38b41ba91bf86542ae9183c3bbc2ba416b45b4fb6387a7a75d74d0826",
+      "sha256": "ae14e22016e870f06558a6fd20f6560cebb6b9e774dc68eb96426ef64d81ad9e",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/players/players.csv"
     },
     "roster_2026": {
       "bytes": 991310,
       "path": "data/raw/2026/roster_2026.csv",
-      "sha256": "eb4c37d37a37b5b5333fc605dfaf80c2e22a0264954617bc522c3616cc16c278",
+      "sha256": "b1af1a49fc8998c5c2139451ea40c5b7ae3c25358a8d1fcda3910696a0da61fe",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/rosters/roster_2026.csv"
     },
     "schedules": {
-      "bytes": 2193814,
+      "bytes": 2193811,
       "path": "data/raw/2026/schedules.csv",
-      "sha256": "f28bffef7b75917503ad0e83e6d297575c94a6676fa8894d13321f51efaa6f33",
+      "sha256": "a401cb2296c29f11dbd63f1a11c0f7bd62abb74247d41104a81782b8809d7569",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/schedules/games.csv"
     },
     "snap_counts": {
