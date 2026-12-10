@@ -1,0 +1,11 @@
+# Public daily data refresh — December 10, 2026
+
+NFL source refresh at 17:27 UTC passed the source and offline warehouse verifiers. The 2026 warehouse contains 5,261 player-week rows and 193 sourced games through complete Week 13 (14 of 14 games). Refreshed player identities resolve the previous two unmatched snap-player IDs. Source corrections and current schedule inputs are retained without manufacturing Week 14 actuals. The immutable 2025 warehouse is unchanged.
+
+Current schedule dates select waiver Week 14. Ten public publisher pages were revisited at 17:29 UTC. The importer and all historical waiver verifiers passed: 110 players, five genuine rank publishers / five genuine FAAB publishers, 159 rank cells and 96 FAAB cells. Observations are unchanged; the published snapshot, original capture clocks, source dates, native units and historical weeks remain byte-identical.
+
+Week 14 DFS sources recovered, including BUF–GB Showdown 157867. All 21 exact slates (157847–157852 and 157854–157868) passed the source gate with `publishable:true` and the offline verifier. The candidate adds 21 captures / 4,541 prices, reaching 585 captures / 125,495 prices. All 564 old capture rows and 120,954 old price rows remain identical. Official FLEX/CPT salary populations and explicit 1.5× Captain projection derivation are retained.
+
+DFS publication is blocked by GitHub's 100 MiB single-file limit. The candidate archive is 107,413,504 bytes; three lossless page-size compactions produced 106,823,680, 115,286,016 and 111,706,112 bytes, all over the 104,857,600-byte gate. The correction circuit breaker stops further attempts. The verified candidate and public source captures remain in ignored run evidence. The published Week 13 DFS JSON and archive are restored byte-for-byte; no history is removed and no failed publication is represented as current Week 14 coverage. A separate archive-storage change is required to publish new DFS captures.
+
+Only the independently verified NFL feed is included in this release. Full application checks, lint, independent read-only review, exact-head candidate verification, and both permanent alias readbacks are required before declaring the release complete. Run evidence is under `artifacts/daily-refresh-20261210/` in the isolated checkout; no private Yahoo observations or reports are accessed by this workflow.
