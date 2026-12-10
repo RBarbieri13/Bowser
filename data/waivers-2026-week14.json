@@ -1,0 +1,3980 @@
+{
+  "season": 2026,
+  "waiverWeek": 14,
+  "capturedAt": "2026-12-10T02:21:51.583309+00:00",
+  "sources": [
+    {
+      "id": "fantasypros",
+      "label": "FantasyPros",
+      "type": "expert",
+      "rankCount": 5,
+      "faabCount": 27,
+      "publishedAt": "2026-12-09",
+      "coverageNote": "Public PPR preview; bids use the publisher’s $100 reference.",
+      "capturedAt": "2026-12-10T02:21:44.412068+00:00",
+      "evidence": [
+        {
+          "url": "https://www.fantasypros.com/nfl/rankings/?scoring=PPR&type=waiver",
+          "sha256": "3c0704f06fe8749346d84574610173c513499dea0eb5619156dd1e3b9e9f3309",
+          "datePublished": "2026-12-09",
+          "capturedAt": "2026-12-10T02:21:43.999525+00:00"
+        },
+        {
+          "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
+          "sha256": "c3d8c815cf99e76b46706325b7b7a0c562bd5d84c8e4aeab2c6cea0e51702f53",
+          "datePublished": "2026-12-08T12:18:42+00:00",
+          "dateModified": "2026-12-08T12:19:05+00:00",
+          "capturedAt": "2026-12-10T02:21:44.412068+00:00"
+        }
+      ],
+      "rankUrl": "https://www.fantasypros.com/nfl/rankings/?scoring=PPR&type=waiver",
+      "rankMethod": "within-position ordinal of published overall waiver priority",
+      "faabUrl": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-14-2026/",
+      "rankScoring": "PPR"
+    },
+    {
+      "id": "rotoballer",
+      "label": "RotoBaller",
+      "type": "expert",
+      "rankCount": 85,
+      "faabCount": 20,
+      "publishedAt": "2026-12-08T10:00:20-05:00",
+      "coverageNote": "Overall priority normalized by position; bid tiers retain source units.",
+      "capturedAt": "2026-12-10T02:21:45.008590+00:00",
+      "evidence": [
+        {
+          "url": "https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-14-2026/2014772",
+          "sha256": "19ed0536caf2cc0bc4256eff188cb772f0e4a7fda8a0bb2b165c70b936030b41",
+          "datePublished": "2026-12-08T10:00:20-05:00",
+          "dateModified": "2026-12-08T10:13:25-05:00",
+          "capturedAt": "2026-12-10T02:21:44.800039+00:00"
+        },
+        {
+          "url": "https://www.rotoballer.com/faab-waiver-wire-advice-week-14-fantasy-pickups-2026/2015330",
+          "sha256": "3e22d4a90dcbe590657b2b31f4c5b468969ff8a29774d8e655aea78487f85c83",
+          "datePublished": "2026-12-08T09:55:51-05:00",
+          "dateModified": "2026-12-08T19:48:49-05:00",
+          "capturedAt": "2026-12-10T02:21:45.008590+00:00"
+        }
+      ],
+      "rankUrl": "https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-14-2026/2014772",
+      "rankMethod": "within-position ordinal of published overall waiver priority",
+      "faabUrl": "https://www.rotoballer.com/faab-waiver-wire-advice-week-14-fantasy-pickups-2026/2015330"
+    },
+    {
+      "id": "footballguys",
+      "label": "Footballguys",
+      "type": "expert",
+      "rankCount": 0,
+      "faabCount": 8,
+      "publishedAt": "2026-12-07",
+      "coverageNote": "Percent of annual FAAB.",
+      "capturedAt": "2026-12-10T02:21:46.798770+00:00",
+      "evidence": [
+        {
+          "url": "https://www.footballguys.com/article/2026-email-feature-top-waiver-wire-pickups-week14",
+          "sha256": "4aad92df25d7c7c8be72c9f09692b4786ebfd9334e0c63f3f08e34b03e4e56e1",
+          "datePublished": "2026-12-07",
+          "capturedAt": "2026-12-10T02:21:46.798770+00:00"
+        }
+      ],
+      "faabUrl": "https://www.footballguys.com/article/2026-email-feature-top-waiver-wire-pickups-week14"
+    },
+    {
+      "id": "nfl",
+      "label": "NFL",
+      "type": "expert",
+      "rankCount": 15,
+      "faabCount": 0,
+      "publishedAt": "2026-12-07T16:25:43.537Z",
+      "coverageNote": "Published overall waiver priorities, normalized by position.",
+      "capturedAt": "2026-12-10T02:21:47.600394+00:00",
+      "evidence": [
+        {
+          "url": "https://amp.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
+          "sha256": "e056a0143b92beec155f191e899bf38f1ba9da550de4b024c9e4fc0c3d524a52",
+          "datePublished": "2026-12-07T16:25:43.537Z",
+          "dateModified": "2026-12-08T00:45:19.537Z",
+          "capturedAt": "2026-12-10T02:21:47.600394+00:00"
+        }
+      ],
+      "rankUrl": "https://amp.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
+      "rankMethod": "within-position ordinal of published overall waiver priority"
+    },
+    {
+      "id": "blitz",
+      "label": "Blitz Sports Media",
+      "type": "expert",
+      "rankCount": 0,
+      "faabCount": 0,
+      "publishedAt": "2026-12-07T17:19:20-06:00",
+      "coverageNote": "Current article has unnumbered recommendations, not numeric ranks; excluded from ranking publisher counts.",
+      "capturedAt": "2026-12-10T02:21:48.228954+00:00",
+      "evidence": [
+        {
+          "url": "https://blitzsportsmedia.com/fantasy-football-waiver-wire-wk14-26/",
+          "sha256": "e129aec2b5fb82d60dbf02415e7a1662735efa9d6cca33bd64792cdfe4447769",
+          "datePublished": "2026-12-07T17:19:20-06:00",
+          "dateModified": "2026-12-07T17:19:23-06:00",
+          "capturedAt": "2026-12-10T02:21:48.228954+00:00"
+        }
+      ],
+      "rankUrl": "https://blitzsportsmedia.com/fantasy-football-waiver-wire-wk14-26/",
+      "rankMethod": "within-position ordinal of published overall waiver priority"
+    },
+    {
+      "id": "cbs",
+      "label": "CBS Sports",
+      "type": "expert",
+      "rankCount": 34,
+      "faabCount": 29,
+      "publishedAt": "2026-12-08T16:20:11+00:00",
+      "coverageNote": "Explicit positional add order; remaining FAAB and format-specific tiers. Ambiguous operator-plus-range phrases are omitted.",
+      "capturedAt": "2026-12-10T02:21:49.946043+00:00",
+      "evidence": [
+        {
+          "url": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-waiver-wire-sione-vaki-deserves-priority-as-we-await-jahmyr-gibbs-injury-updates/",
+          "sha256": "1716acc9a4e03599f20c2478baef81b376b850971b82a9010d97f24b86b2e4e7",
+          "datePublished": "2026-12-08T16:20:11+00:00",
+          "dateModified": "2026-12-08T16:20:11+00:00",
+          "capturedAt": "2026-12-10T02:21:49.946043+00:00"
+        }
+      ],
+      "rankUrl": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-waiver-wire-sione-vaki-deserves-priority-as-we-await-jahmyr-gibbs-injury-updates/",
+      "rankMethod": "publisher explicitly ordered positional waiver priorities",
+      "faabUrl": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-waiver-wire-sione-vaki-deserves-priority-as-we-await-jahmyr-gibbs-injury-updates/"
+    },
+    {
+      "id": "playerprofiler",
+      "label": "PlayerProfiler",
+      "type": "expert",
+      "rankCount": 0,
+      "faabCount": 12,
+      "publishedAt": "2026-12-08T14:19:29+00:00",
+      "coverageNote": "Published dollar ranges for a $100 reference budget; PPR, six-point passing TDs. Bench-depth tiers remain separate; article order is not a ranking.",
+      "capturedAt": "2026-12-10T02:21:50.224916+00:00",
+      "evidence": [
+        {
+          "url": "https://www.playerprofiler.com/article/week-14-waiver-wire-top-fantasy-football-pickups-2026/",
+          "sha256": "eb7f1f08c0752f55884083dc0e7b2f015560ce5a997ea0b8aa83182c78f98797",
+          "datePublished": "2026-12-08T14:19:29+00:00",
+          "dateModified": "2026-12-08T14:21:35+00:00",
+          "capturedAt": "2026-12-10T02:21:50.224916+00:00"
+        }
+      ],
+      "faabUrl": "https://www.playerprofiler.com/article/week-14-waiver-wire-top-fantasy-football-pickups-2026/"
+    },
+    {
+      "id": "sharp",
+      "label": "Sharp Football Analysis",
+      "type": "expert",
+      "rankCount": 20,
+      "faabCount": 0,
+      "publishedAt": "2026-12-08T18:30:55-05:00",
+      "coverageNote": "Explicit numbered positional waiver priorities only; Watch List and Deep Cuts are not ranked.",
+      "capturedAt": "2026-12-10T02:21:51.583309+00:00",
+      "evidence": [
+        {
+          "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+          "sha256": "75e47603251f6660c496428c5853fb41041ac84b64b5792eb6cdc8aff061f316",
+          "datePublished": "2026-12-08T18:30:55-05:00",
+          "dateModified": "2026-12-08T18:30:55-05:00",
+          "capturedAt": "2026-12-10T02:21:51.583309+00:00"
+        }
+      ],
+      "rankUrl": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-14-2026/",
+      "rankMethod": "publisher explicitly ordered positional waiver priorities"
+    }
+  ],
+  "players": [
+    {
+      "id": "team:dst:CAR",
+      "playerId": null,
+      "name": "Carolina Panthers",
+      "position": "DST",
+      "team": "CAR",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 83
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 1,
+          "high": 3,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 3,
+              "high": 4,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 4,
+              "high": 6,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:CHI",
+      "playerId": null,
+      "name": "Chicago Bears",
+      "position": "DST",
+      "team": "CHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 78
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 11
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:CLE",
+      "playerId": null,
+      "name": "Cleveland Browns",
+      "position": "DST",
+      "team": "CLE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 82
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 12
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 3,
+          "high": 5,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 5,
+              "high": 7,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 7,
+              "high": 10,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:DET",
+      "playerId": null,
+      "name": "Detroit Lions",
+      "position": "DST",
+      "team": "DET",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 7,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 84
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:JAX",
+      "playerId": null,
+      "name": "Jacksonville Jaguars",
+      "position": "DST",
+      "team": "JAX",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 79
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:LV",
+      "playerId": null,
+      "name": "Las Vegas Raiders",
+      "position": "DST",
+      "team": "LV",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 8,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 85
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 1,
+          "high": 2,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 3,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 3,
+              "high": 5,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:PHI",
+      "playerId": null,
+      "name": "Philadelphia Eagles",
+      "position": "DST",
+      "team": "PHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 80
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "team:dst:TB",
+      "playerId": null,
+      "name": "Tampa Bay Buccaneers",
+      "position": "DST",
+      "team": "TB",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 81
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0031203",
+      "playerId": "00-0031203",
+      "name": "Cairo Santos",
+      "position": "K",
+      "team": "CHI",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0037224",
+      "playerId": "00-0037224",
+      "name": "Cameron Dicker",
+      "position": "K",
+      "team": "LAC",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 3,
+              "high": 3,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0033787",
+      "playerId": "00-0033787",
+      "name": "Jake Elliott",
+      "position": "K",
+      "team": "PHI",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 0,
+          "high": 0,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034794",
+      "playerId": "00-0034794",
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0035269",
+      "playerId": "00-0035269",
+      "name": "Matt Gay",
+      "position": "K",
+      "team": "LV",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 0,
+          "high": 0,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0027973",
+      "playerId": "00-0027973",
+      "name": "Andy Dalton",
+      "position": "QB",
+      "team": "ATL",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 13,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 74
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 9,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "Superflex / two-QB"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039164",
+      "playerId": "00-0039164",
+      "name": "Anthony Richardson",
+      "position": "QB",
+      "team": "IND",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 67
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 13
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 3,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 6,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 6,
+          "high": 9,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 9,
+              "high": 15,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 40,
+              "high": 50,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Superflex Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 25,
+          "high": 50,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034855",
+      "playerId": "00-0034855",
+      "name": "Baker Mayfield",
+      "position": "QB",
+      "team": "TB",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 10,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 71
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 2,
+          "high": 4,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Standard Bench · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039150",
+      "playerId": "00-0039150",
+      "name": "Bryce Young",
+      "position": "QB",
+      "team": "CAR",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 66
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040676",
+      "playerId": "00-0040676",
+      "name": "Cam Ward",
+      "position": "QB",
+      "team": "TEN",
+      "rankings": {
+        "fantasypros": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 1
+        },
+        "rotoballer": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 63
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 2
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 5,
+          "high": 5,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 10,
+              "high": 10,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "playerprofiler": {
+          "low": 8,
+          "high": 10,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Shallow League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041562",
+      "playerId": "00-0041562",
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 8,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 69
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 8,
+          "high": 12,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 12,
+              "high": 18,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 50,
+              "high": 60,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Superflex Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 25,
+          "high": 50,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 0,
+          "high": 5,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-most",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0030565",
+      "playerId": "00-0030565",
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 12,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 73
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0039923",
+      "playerId": "00-0039923",
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "team": "NYG",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 9,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 70
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0039398",
+      "playerId": "00-0039398",
+      "name": "Joe Milton III",
+      "position": "QB",
+      "team": "PHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 64
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0036355",
+      "playerId": "00-0036355",
+      "name": "Justin Herbert",
+      "position": "QB",
+      "team": "LAC",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 7,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 68
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0039577",
+      "playerId": "00-0039577",
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 10,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "footballguys": {
+          "low": 15,
+          "high": 30,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "Superflex / two-QB"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0040014",
+      "playerId": "00-0040014",
+      "name": "Kyle McCord",
+      "position": "QB",
+      "team": "MIA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 16,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 77
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0038128",
+      "playerId": "00-0038128",
+      "name": "Malik Willis",
+      "position": "QB",
+      "team": "MIA",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 7,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "footballguys": {
+          "low": 15,
+          "high": 30,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0032268",
+      "playerId": "00-0032268",
+      "name": "Marcus Mariota",
+      "position": "QB",
+      "team": "WAS",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034771",
+      "playerId": "00-0034771",
+      "name": "Mason Rudolph",
+      "position": "QB",
+      "team": "PIT",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 15,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 76
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0034869",
+      "playerId": "00-0034869",
+      "name": "Sam Darnold",
+      "position": "QB",
+      "team": "SEA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 62
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040668",
+      "playerId": "00-0040668",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 65
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 6
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 5,
+              "high": 5,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 8,
+          "high": 12,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 12,
+              "high": 18,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 50,
+              "high": 60,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Superflex Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 20,
+          "high": 40,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 4,
+          "high": 6,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Deep League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039376",
+      "playerId": "00-0039376",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 11,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 72
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 8,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "Superflex / two-QB"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038476",
+      "playerId": "00-0038476",
+      "name": "Tommy DeVito",
+      "position": "QB",
+      "team": "NE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 14,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 75
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0032104",
+      "playerId": "00-0032104",
+      "name": "Ameer Abdullah",
+      "position": "RB",
+      "team": "JAX",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 9,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 21
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 5,
+              "high": 5,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039373",
+      "playerId": "00-0039373",
+      "name": "Audric Estime",
+      "position": "RB",
+      "team": "NO",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 8,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 17
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 4,
+          "high": 4,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 8,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 6,
+          "high": 8,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 12,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 12,
+              "high": 18,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0035250",
+      "playerId": "00-0035250",
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 8
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040162",
+      "playerId": "00-0040162",
+      "name": "Dylan Sampson",
+      "position": "RB",
+      "team": "CLE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 10
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 4,
+              "high": 4,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038797",
+      "playerId": "00-0038797",
+      "name": "Emanuel Wilson",
+      "position": "RB",
+      "team": "SEA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 7,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 14
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0037197",
+      "playerId": "00-0037197",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 10,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 23
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 5,
+          "high": 8,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 12,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 12,
+              "high": 18,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0036158",
+      "playerId": "00-0036158",
+      "name": "J.K. Dobbins",
+      "position": "RB",
+      "team": "JAX",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 10,
+          "high": 15,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 15,
+              "high": 20,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 20,
+              "high": 30,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039874",
+      "playerId": "00-0039874",
+      "name": "Jaylen Wright",
+      "position": "RB",
+      "team": "MIA",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 8,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 4,
+              "high": 4,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 6,
+          "high": 8,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 12,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 12,
+              "high": 18,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039344",
+      "playerId": "00-0039344",
+      "name": "Jonathon Brooks",
+      "position": "RB",
+      "team": "CAR",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 17,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 45
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0034975",
+      "playerId": "00-0034975",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 5
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 1
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 3,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 6,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 7,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 10,
+              "high": 14,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 14,
+              "high": 20,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "playerprofiler": {
+          "low": 4,
+          "high": 6,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Standard Bench · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041052",
+      "playerId": "00-0041052",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 9
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 3,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 7,
+              "high": 7,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041096",
+      "playerId": "00-0041096",
+      "name": "Kaytron Allen",
+      "position": "RB",
+      "team": "MIA",
+      "rankings": {},
+      "faab": {
+        "rotoballer": {
+          "low": 4,
+          "high": 6,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 10,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 10,
+              "high": 15,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038454",
+      "playerId": "00-0038454",
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "team": "LAC",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 15,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 39
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040730",
+      "playerId": "00-0040730",
+      "name": "RJ Harvey",
+      "position": "RB",
+      "team": "DEN",
+      "rankings": {
+        "fantasypros": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 2
+        },
+        "rotoballer": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 3
+        }
+      },
+      "faab": {
+        "playerprofiler": {
+          "low": 12,
+          "high": 15,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Shallow League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039875",
+      "playerId": "00-0039875",
+      "name": "Ray Davis",
+      "position": "RB",
+      "team": "BUF",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 16,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 44
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0033526",
+      "playerId": "00-0033526",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 2
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 7
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038951",
+      "playerId": "00-0038951",
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 14,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 34
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041125",
+      "playerId": "00-0041125",
+      "name": "Seth McGowan",
+      "position": "RB",
+      "team": "IND",
+      "rankings": {
+        "sharp": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039364",
+      "playerId": "00-0039364",
+      "name": "Sione Vaki",
+      "position": "RB",
+      "team": "DET",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 12,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 29
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 14
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 3,
+              "high": 3,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 20,
+          "high": 25,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 25,
+              "high": 30,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 30,
+              "high": 40,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 15,
+          "high": 30,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 15,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 10,
+          "high": 15,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Deep League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038555",
+      "playerId": "00-0038555",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 13,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 33
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0035537",
+      "playerId": "00-0035537",
+      "name": "Ty Johnson",
+      "position": "RB",
+      "team": "BUF",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 18,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 56
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0039384",
+      "playerId": "00-0039384",
+      "name": "Tyrone Tracy Jr.",
+      "position": "RB",
+      "team": "NYG",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 11,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 28
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039746",
+      "playerId": "00-0039746",
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 7,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039793",
+      "playerId": "00-0039793",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 47
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 3,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 6,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "cbs": {
+          "low": 0,
+          "high": 5,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-most",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 3,
+          "high": 5,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Standard Bench · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038935",
+      "playerId": "00-0038935",
+      "name": "Brenton Strange",
+      "position": "TE",
+      "team": "JAX",
+      "rankings": {
+        "nfl": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 15
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038129",
+      "playerId": "00-0038129",
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 0,
+          "high": 0,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 1,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Deep League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034383",
+      "playerId": "00-0034383",
+      "name": "Dalton Schultz",
+      "position": "TE",
+      "team": "HOU",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 19
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0031610",
+      "playerId": "00-0031610",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 37
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 7,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 1,
+          "high": 2,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 3,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 3,
+              "high": 5,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0033885",
+      "playerId": "00-0033885",
+      "name": "David Njoku",
+      "position": "TE",
+      "team": "LAC",
+      "rankings": {},
+      "faab": {
+        "fantasypros": {
+          "low": 0,
+          "high": 0,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041395",
+      "playerId": "00-0041395",
+      "name": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 8,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 52
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040584",
+      "playerId": "00-0040584",
+      "name": "Gunnar Helm",
+      "position": "TE",
+      "team": "TEN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 9,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 57
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0033090",
+      "playerId": "00-0033090",
+      "name": "Hunter Henry",
+      "position": "TE",
+      "team": "NE",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034753",
+      "playerId": "00-0034753",
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 22
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040736",
+      "playerId": "00-0040736",
+      "name": "Mason Taylor",
+      "position": "TE",
+      "team": "NYJ",
+      "rankings": {
+        "sharp": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039066",
+      "playerId": "00-0039066",
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "rankings": {
+        "sharp": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 4,
+              "high": 4,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0034829",
+      "playerId": "00-0034829",
+      "name": "Mike Gesicki",
+      "position": "TE",
+      "team": "CIN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 25
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041503",
+      "playerId": "00-0041503",
+      "name": "Nate Boerkircher",
+      "position": "TE",
+      "team": "JAX",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 10,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 59
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0036894",
+      "playerId": "00-0036894",
+      "name": "Pat Freiermuth",
+      "position": "TE",
+      "team": "PIT",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 2,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Shallow League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041558",
+      "playerId": "00-0041558",
+      "name": "Sam Roush",
+      "position": "TE",
+      "team": "CHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 7,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 48
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 1,
+          "high": 1,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0033110",
+      "playerId": "00-0033110",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 36
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 1,
+          "high": 2,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 3,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 3,
+              "high": 5,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039890",
+      "playerId": "00-0039890",
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 8,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 15
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038619",
+      "playerId": "00-0038619",
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "team": "CIN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 24,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 46
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0036261",
+      "playerId": "00-0036261",
+      "name": "Brandon Aiyuk",
+      "position": "WR",
+      "team": "WAS",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 15,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 30
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 2,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Deep League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041523",
+      "playerId": "00-0041523",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "rankings": {
+        "fantasypros": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 5
+        },
+        "rotoballer": {
+          "scope": "position",
+          "rank": 7,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 13
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 9
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 2,
+          "high": 2,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 4,
+              "high": 4,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041525",
+      "playerId": "00-0041525",
+      "name": "Chris Bell",
+      "position": "WR",
+      "team": "MIA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 29,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 54
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0033908",
+      "playerId": "00-0033908",
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 25,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 49
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040024",
+      "playerId": "00-0040024",
+      "name": "Darius Cooper",
+      "position": "WR",
+      "team": "PHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 13,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 26
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0036309",
+      "playerId": "00-0036309",
+      "name": "Darnell Mooney",
+      "position": "WR",
+      "team": "NYG",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 32,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 60
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041035",
+      "playerId": "00-0041035",
+      "name": "De'Zhaun Stribling",
+      "position": "WR",
+      "team": "SF",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 18,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 35
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0038621",
+      "playerId": "00-0038621",
+      "name": "DeMario Douglas",
+      "position": "WR",
+      "team": "NE",
+      "rankings": {
+        "nfl": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 10
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 4,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0039424",
+      "playerId": "00-0039424",
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 21,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 41
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0040170",
+      "playerId": "00-0040170",
+      "name": "Elic Ayomanor",
+      "position": "WR",
+      "team": "TEN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 9,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 16
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 3,
+          "high": 5,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 5,
+              "high": 8,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 8,
+              "high": 12,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041489",
+      "playerId": "00-0041489",
+      "name": "Germie Bernard",
+      "position": "WR",
+      "team": "PIT",
+      "rankings": {
+        "sharp": {
+          "scope": "position",
+          "rank": 5,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0041368",
+      "playerId": "00-0041368",
+      "name": "Harrison Wallace III",
+      "position": "WR",
+      "team": "ARI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 17,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 32
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 4
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 9,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "rotoballer": {
+          "low": 4,
+          "high": 6,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 9,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 9,
+              "high": 15,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 15,
+          "high": 30,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0036407",
+      "playerId": "00-0036407",
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 16,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 31
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0038994",
+      "playerId": "00-0038994",
+      "name": "Jordan Addison",
+      "position": "WR",
+      "team": "MIN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 1
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040172",
+      "playerId": "00-0040172",
+      "name": "Jordan Watkins",
+      "position": "WR",
+      "team": "SF",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 30,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 55
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041100",
+      "playerId": "00-0041100",
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 6
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0030279",
+      "playerId": "00-0030279",
+      "name": "Keenan Allen",
+      "position": "WR",
+      "team": "SF",
+      "rankings": {
+        "fantasypros": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 3
+        },
+        "rotoballer": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 7
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 3,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 5
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 4,
+          "high": 4,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 8,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "playerprofiler": {
+          "low": 3,
+          "high": 5,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Shallow League · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0040590",
+      "playerId": "00-0040590",
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 5,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 11
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 3,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 3,
+          "high": 3,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 6,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0033555",
+      "playerId": "00-0033555",
+      "name": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 22,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 42
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040867",
+      "playerId": "00-0040867",
+      "name": "Makai Lemon",
+      "position": "WR",
+      "team": "PHI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 6,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 12
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041042",
+      "playerId": "00-0041042",
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 10,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 18
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 8,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "name:wr:marvinharrison",
+      "playerId": null,
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": null,
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 19,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 38
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "unknown"
+    },
+    {
+      "id": "00-0039849",
+      "playerId": "00-0039849",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "rankings": {
+        "cbs": {
+          "scope": "position",
+          "rank": 7,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "cbs": {
+          "low": 5,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0040134",
+      "playerId": "00-0040134",
+      "name": "Pat Bryant",
+      "position": "WR",
+      "team": "DEN",
+      "rankings": {
+        "fantasypros": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 4
+        },
+        "rotoballer": {
+          "scope": "position",
+          "rank": 2,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 4
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 1,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 3
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 1,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        },
+        "sharp": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 4,
+          "high": 4,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 8,
+              "high": 8,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 1,
+              "high": 1,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 20,
+          "high": 25,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 25,
+              "high": 30,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 30,
+              "high": 40,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "footballguys": {
+          "low": 50,
+          "high": 100,
+          "unit": "percent",
+          "budgetBasis": "annual"
+        },
+        "cbs": {
+          "low": 10,
+          "high": null,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "operator": "at-least",
+          "tier": "source base"
+        },
+        "playerprofiler": {
+          "low": 12,
+          "high": 15,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "Standard Bench · PPR, six-point passing TDs",
+          "referenceBudget": 100
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0038544",
+      "playerId": "00-0038544",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "rankings": {
+        "sharp": {
+          "scope": "position",
+          "rank": 6,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0037545",
+      "playerId": "00-0037545",
+      "name": "Rashid Shaheed",
+      "position": "WR",
+      "team": "SEA",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 27,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 51
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0041070",
+      "playerId": "00-0041070",
+      "name": "Reggie Virgil",
+      "position": "WR",
+      "team": "ARI",
+      "rankings": {},
+      "faab": {
+        "rotoballer": {
+          "low": 1,
+          "high": 2,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 3,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 3,
+              "high": 5,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    },
+    {
+      "id": "00-0037816",
+      "playerId": "00-0037816",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 12,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 24
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0036646",
+      "playerId": "00-0036646",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "team": "ARI",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 33,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 61
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040154",
+      "playerId": "00-0040154",
+      "name": "Tai Felton",
+      "position": "WR",
+      "team": "MIN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 28,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 53
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0038977",
+      "playerId": "00-0038977",
+      "name": "Tank Dell",
+      "position": "WR",
+      "team": "HOU",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 11,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 20
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "name:wr:travishunter",
+      "playerId": null,
+      "name": "Travis Hunter",
+      "position": "WR",
+      "team": null,
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 31,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 58
+        }
+      },
+      "faab": {},
+      "identityMethod": "publisher name and position",
+      "teamProvenance": "unknown"
+    },
+    {
+      "id": "00-0040727",
+      "playerId": "00-0040727",
+      "name": "Tre Harris",
+      "position": "WR",
+      "team": "LAC",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 26,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 50
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0037742",
+      "playerId": "00-0037742",
+      "name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 23,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 43
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0038618",
+      "playerId": "00-0038618",
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 14,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 27
+        }
+      },
+      "faab": {},
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "nflverse player dictionary"
+    },
+    {
+      "id": "00-0040522",
+      "playerId": "00-0040522",
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "team": "TEN",
+      "rankings": {
+        "rotoballer": {
+          "scope": "position",
+          "rank": 20,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 40
+        },
+        "nfl": {
+          "scope": "position",
+          "rank": 4,
+          "method": "within-position ordinal of published overall waiver priority",
+          "overallRank": 8
+        },
+        "cbs": {
+          "scope": "position",
+          "rank": 2,
+          "method": "publisher explicitly ordered positional waiver priorities"
+        }
+      },
+      "faab": {
+        "fantasypros": {
+          "low": 1,
+          "high": 1,
+          "unit": "dollars",
+          "budgetBasis": "unspecified",
+          "tier": "True Value",
+          "referenceBudget": 100,
+          "alternatives": [
+            {
+              "low": 2,
+              "high": 2,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Desperate Need",
+              "referenceBudget": 100
+            },
+            {
+              "low": 0,
+              "high": 0,
+              "unit": "dollars",
+              "budgetBasis": "unspecified",
+              "tier": "Budget-Minded",
+              "referenceBudget": 100
+            }
+          ]
+        },
+        "rotoballer": {
+          "low": 4,
+          "high": 6,
+          "unit": "percent",
+          "budgetBasis": "unspecified",
+          "tier": "base",
+          "alternatives": [
+            {
+              "low": 6,
+              "high": 9,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Aggressive Bid"
+            },
+            {
+              "low": 9,
+              "high": 15,
+              "unit": "percent",
+              "budgetBasis": "unspecified",
+              "tier": "Desperation Bid"
+            }
+          ]
+        },
+        "cbs": {
+          "low": 5,
+          "high": 10,
+          "unit": "percent",
+          "budgetBasis": "remaining",
+          "tier": "source base"
+        }
+      },
+      "identityMethod": "unique nflverse name and position",
+      "teamProvenance": "publisher"
+    }
+  ],
+  "methodology": "Verified source-native waiver priorities and FAAB. Missing cells are unavailable. Budget bases and format tiers remain separate."
+}

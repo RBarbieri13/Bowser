@@ -12,6 +12,23 @@ spec=importlib.util.spec_from_file_location('waiver_import',ROOT/'scripts/import
 w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
 
 class WaiverImportTests(unittest.TestCase):
+    def test_nfl_hyphenated_priority_header_preserves_explicit_order_and_rejects_prose(self):
+        rows = ''.join(f'<tr><td>{i}) RB Player {i}, Lions</td><td>vs. Titans</td></tr>'
+                       for i in range(1, 11))
+        def table(header):
+            return w.Page(f'<table><tr><th>{header}</th><th>Next opponent</th></tr>{rows}</table>')
+        original = w.parse_nfl_rank(table('Waiver Wire Priority Rankings'))
+        hyphenated = w.parse_nfl_rank(table('Waiver-Wire Priority Rankings'))
+        self.assertEqual(hyphenated, original)
+        self.assertEqual([row['overallRank'] for row in hyphenated], list(range(1, 11)))
+        self.assertEqual([row['rank'] for row in hyphenated], list(range(1, 11)))
+        self.assertTrue(all(row['team'] == 'DET' for row in hyphenated))
+        with self.assertRaisesRegex(ValueError, 'explicit priority table missing'):
+            w.parse_nfl_rank(table('Players to consider'))
+        with self.assertRaisesRegex(ValueError, 'truncated'):
+            w.parse_nfl_rank(w.Page('<table><tr><th>Waiver-Wire Priority Rankings</th></tr>'
+                                   '<tr><td>1) RB Player 1, Lions</td></tr></table>'))
+
     def test_rotoballer_scoring_ranges_remain_separate_and_unknown_prose_fails(self):
         def article(value):
             return w.Page(''.join(f'<h3>Player {i} (WR, TEN) - 20% rostered</h3>'
