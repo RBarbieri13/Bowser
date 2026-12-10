@@ -182,7 +182,8 @@ def parse_rotoballer_rank(page):
 
 def parse_nfl_rank(page):
     for table in page.tables():
-        if table and 'Waiver Wire Priority Rankings' in ' '.join(table[0]):
+        if table and any(label in ' '.join(table[0]) for label in
+                         ('Waiver Wire Priority Rankings', 'Waiver-Wire Priority Rankings')):
             out=[]
             for cells in table[1:]:
                 m=re.fullmatch(r'(\d+)\) (QB|RB|WR|TE) (.+), ([\w ]+)',re.sub(r'\s*\*+$', '', cells[0]))
