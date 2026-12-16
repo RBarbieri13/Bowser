@@ -24,6 +24,8 @@ SOURCES = {
     'dknetwork': ('DK Network', 'dknetwork', 'dknetwork', '12-team PPR, 1QB, four-point passing TDs; percent of remaining FAAB.'),
     'playerprofiler': ('PlayerProfiler', None, 'playerprofiler', 'Published dollar ranges for a $100 reference budget; PPR, six-point passing TDs. Bench-depth tiers remain separate; article order is not a ranking.'),
     'sharp': ('Sharp Football Analysis', 'sharp', None, 'Explicit numbered positional waiver priorities only; Watch List and Deep Cuts are not ranked.'),
+    'fantasyalarm': ('FantasyAlarm', None, 'fantasyalarm', 'Source-native FAAB percent ranges; budget basis unspecified. Qualitative waiver priority is not a numeric rank.'),
+    'fantasylife': ('FantasyLife', None, 'fantasylife', 'Public preview only. Native percent bids retain league-size, scoring and QB-format tiers; budget basis unspecified. Premium sections are unavailable.'),
 }
 
 PUBLISHER_HOSTS = {
@@ -36,6 +38,8 @@ PUBLISHER_HOSTS = {
     'dknetwork': {'dknetwork.draftkings.com'},
     'playerprofiler': {'www.playerprofiler.com'},
     'sharp': {'www.sharpfootballanalysis.com'},
+    'fantasyalarm': {'www.fantasyalarm.com'},
+    'fantasylife': {'www.fantasylife.com'},
 }
 CAPTURE_HOSTS = {key: PUBLISHER_HOSTS[sid] for sid, (_, rank, faab, _) in SOURCES.items()
                  for key in (rank, faab) if key}
@@ -50,7 +54,7 @@ def verify_url(key, url):
 
 def capture_keys(evidence):
     keys = set(evidence)
-    required = set(CAPTURE_HOSTS) - {'dknetwork', 'playerprofiler', 'sharp'}
+    required = set(CAPTURE_HOSTS) - {'dknetwork', 'playerprofiler', 'sharp', 'fantasyalarm', 'fantasylife'}
     if not required <= keys or not keys <= set(CAPTURE_HOSTS) or not keys & {'dknetwork', 'playerprofiler'}:
         raise ValueError('Captures require the core publishers and a current DK Network or PlayerProfiler FAAB edition')
     return [key for key in CAPTURE_HOSTS if key in keys]
@@ -286,6 +290,13 @@ def reviewed_cbs_bids(page, ranks, bids, week):
 
 
 def playerprofiler_bids(page, week):
+    content = ' '.join(page.lines)
+    if ('top three players at each position' in content
+            and not re.search(r'\$\s*\d|\d+(?:-\d+)?% of (?:remaining|annual) FAAB',
+                              re.sub(r'\$\d+(?:\.\d+)? per month', '', content))):
+        # The playoff edition replaces priced tiers with unnumbered selections.
+        # Ownership percentages and "spend what's left" are not numeric bids.
+        return []
     if 'a $100 budget' not in ' '.join(page.lines) or 'six-point per passing touchdown' not in ' '.join(page.lines):
         raise ValueError('PlayerProfiler FAAB reference/scoring changed')
     tier = pos = None
@@ -311,6 +322,77 @@ def playerprofiler_bids(page, week):
     return rows
 
 
+def fantasyalarm_bids(page, week):
+    positions = {'Quarterbacks':'QB', 'Running Backs':'RB', 'Wide Receivers':'WR',
+                 'and Yin & Yang Tight End':'TE', 'DST':'DST', 'K':'K'}
+    pos = player = None
+    rows, sections = [], set()
+    for line in page.lines:
+        section = re.fullmatch(rf'NFL Week {week} Waiver(?: Wire)? (.+)', line)
+        if section:
+            pos = positions.get(section[1]);player = None
+            if pos:sections.add(pos)
+            continue
+        identity = re.fullmatch(r'(.+?)(?: - |, )(.+?),? Yahoo: \d+% \| ESPN: \d+% \| Sleeper: \d+%', line)
+        defense = re.fullmatch(r'(.+) DST, Yahoo: \d+% \| ESPN: \d+% \| Sleeper: \d+%', line)
+        if defense:
+            team = waiver.team_key(defense[1])
+            if pos!='DST' or not team:raise ValueError('Invalid FantasyAlarm defense heading')
+            player = {'name':defense[1], 'team':team, 'position':pos}
+        elif identity:
+            team = waiver.team_key(identity[2].rstrip(','))
+            if not pos or not team:raise ValueError('Invalid FantasyAlarm player heading')
+            player = {'name':identity[1], 'team':team, 'position':pos}
+        elif line.startswith('FAAB:'):
+            native = re.fullmatch(r'FAAB: (\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?)%(?: \(.+\))?', line)
+            if not native or not player:raise ValueError('Unmatched FantasyAlarm FAAB figure')
+            rows.append({**player, 'bid':{**waiver.bid(native[1],tier='source base'), 'sourceText':line}})
+            player = None
+    if not {'QB','RB','WR','TE','DST'}<=sections or len(rows)<8:
+        raise ValueError('FantasyAlarm public FAAB coverage truncated')
+    return rows
+
+
+def fantasylife_bids(page, week):
+    pos = player = league = None
+    active = False
+    rows, tiers = [], []
+    positions = {'Quarterback':'QB','Running Back':'RB','Wide Receiver':'WR','Tight End':'TE'}
+    def finish():
+        if not player:return
+        primary = next((b for b in tiers if b['tier']=='Base League (10-12 team) · '+('1QB' if player['position']=='QB' else 'Full PPR')), None)
+        if not primary:raise ValueError('FantasyLife public player missing base format bid')
+        value = dict(primary)
+        value['alternatives'] = [b for b in tiers if b is not primary]
+        rows.append({**player,'bid':value})
+    for line in page.lines:
+        if line in positions:
+            finish();player=None;tiers=[];active=False;league=None;pos=positions[line]
+            continue
+        identity = re.fullmatch(r'(.+) \| ([A-Z]{2,3})',line)
+        if identity and pos:
+            finish();team=waiver.team_key(identity[2])
+            if not team:raise ValueError('Unknown FantasyLife publisher team')
+            player={'name':identity[1],'team':team,'position':pos};tiers=[];active=False;league=None
+        elif line=='FAAB Advice:' and player:active=True
+        elif active and line in {'Base League (10-12 team):','Large League (14-16 team):'}:
+            league=line[:-1]
+        elif active and re.match(r'^(1QB|Superflex|Standard|Half|Full):',line):
+            native=re.fullmatch(r'(1QB|Superflex|Standard|Half|Full): (\d+(?:\.\d+)?)%',line)
+            if not native or not league:raise ValueError('Invalid FantasyLife format-specific price')
+            fmt={'Full':'Full PPR','Half':'Half PPR'}.get(native[1],native[1])
+            tiers.append({**waiver.bid(native[2],tier=league+' · '+fmt),'sourceText':line})
+        elif active and line.startswith('Guillotine:'):
+            native=re.fullmatch(r'Guillotine: (\d+(?:\.\d+)?)%',line)
+            if native:tiers.append({**waiver.bid(native[1],tier='Guillotine'),'sourceText':line})
+            elif line not in {'Guillotine: No Bid','Guillotine: No Bid OR Minimum Bid Only'}:
+                raise ValueError('Unknown FantasyLife Guillotine advice')
+            active=False
+    finish()
+    if len(rows)<5:raise ValueError('FantasyLife public preview truncated')
+    return rows
+
+
 def assemble(directory, week):
     pages, evidence = read_captures(directory, week)
     ranks = {
@@ -332,6 +414,10 @@ def assemble(directory, week):
         bids['playerprofiler'] = playerprofiler_bids(pages['playerprofiler'], week)
     if 'sharp' in pages:
         ranks['sharp'] = sharp_ranks(pages['sharp'], week)
+    if 'fantasyalarm' in pages:
+        bids['fantasyalarm'] = fantasyalarm_bids(pages['fantasyalarm'], week)
+    if 'fantasylife' in pages:
+        bids['fantasylife'] = fantasylife_bids(pages['fantasylife'], week)
     index = waiver.identity_index(DATA / 'raw/2026/players.csv')
     players, sources = {}, []
     for sid, (label, rank_key, bid_key, note) in SOURCES.items():
@@ -349,6 +435,8 @@ def assemble(directory, week):
             source.update(rankUrl=evidence[rank_key]['url'], rankMethod=waiver.METHOD_POSITION if sid in {'cbs', 'sharp'} else waiver.METHOD_OVERALL)
         if sid == 'blitz' and not ranks[sid]:
             source['coverageNote'] = 'Current article has unnumbered recommendations, not numeric ranks; excluded from ranking publisher counts.'
+        if sid == 'playerprofiler' and not bids.get(sid):
+            source['coverageNote'] = 'Current playoff article has unnumbered selections and no numeric FAAB; ownership percentages are excluded from both publisher counts.'
         if bid_key:
             source['faabUrl'] = evidence[bid_key]['url']
         if sid in {'fantasypros', 'dknetwork'}:

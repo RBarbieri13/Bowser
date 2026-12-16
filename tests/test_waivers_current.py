@@ -12,6 +12,47 @@ import import_waivers_current as current
 ROOT=Path(__file__).resolve().parents[1]
 
 class CurrentWaivers(unittest.TestCase):
+    def test_unpriced_playerprofiler_playoff_advice_is_not_numeric_faab(self):
+        html = '<p>my top three players at each position</p><p>spend what’s left of your FAAB</p><p>50% rostered</p><p>($3.75 per month)</p>'
+        self.assertEqual(current.playerprofiler_bids(waiver.Page(html), 15), [])
+        with self.assertRaises(ValueError):
+            current.playerprofiler_bids(waiver.Page(html+'<p>Player | $5-10</p>'), 15)
+
+    def test_fantasyalarm_native_prices_exclude_ownership_and_unpriced_players(self):
+        sections = [('Quarterbacks','QB','Indianapolis Colts'), ('Running Backs','RB','Miami Dolphins'),
+                    ('Wide Receivers','WR','Denver Broncos'), ('and Yin & Yang Tight End','TE','Tampa Bay Buccaneers')]
+        html = ''.join(f'<h2>NFL Week 15 Waiver Wire {section}</h2><h3>Unpriced {pos} - {team} Yahoo: 99% | ESPN: 98% | Sleeper: 97%</h3>'
+                       + ''.join(f'<h3>Player {pos} {i} - {team} Yahoo: 16% | ESPN: 12% | Sleeper: 17%</h3><p>Priority: High</p><p>FAAB: 0-5%</p>' for i in range(2))
+                       for section,pos,team in sections)
+        html += '<h2>NFL Week 15 Waiver DST</h2><h3>Green Bay Packers DST, Yahoo: 20% | ESPN: 30% | Sleeper: 40%</h3><p>FAAB: 5-10% (more if needed)</p>'
+        rows = current.fantasyalarm_bids(waiver.Page(html), 15)
+        self.assertEqual(len(rows),9)
+        self.assertFalse(any('Unpriced' in r['name'] or 'rank' in r for r in rows))
+        self.assertEqual((rows[-1]['team'],rows[-1]['position']),('GB','DST'))
+        self.assertEqual((rows[0]['bid']['low'], rows[0]['bid']['high'],rows[0]['bid']['budgetBasis']),(0,5,'unspecified'))
+        for broken in [html.replace('FAAB: 0-5%', 'FAAB: maybe 5%'), html.replace('Indianapolis Colts','Unknown Team'),
+                       html.replace('Week 15 Waiver DST','Week 14 Waiver DST')]:
+            with self.subTest(broken=broken),self.assertRaises(ValueError):
+                current.fantasyalarm_bids(waiver.Page(broken),15)
+
+    def test_fantasylife_keeps_format_and_size_tiers_and_omits_qualitative_no_bid(self):
+        html = '<h3>Quarterback</h3>' + ''.join(f'<h4>Quarterback {i} | IND</h4><p>Roster: 44%</p><p>FAAB Advice:</p><p>Base League (10-12 team):</p><li>1QB: 32.5%</li><li>Superflex: 92.5%</li><p>Large League (14-16 team):</p><li>1QB: 40%</li><li>Superflex: 97.5%</li><p>Guillotine: No Bid</p>' for i in range(3))
+        html += '<h3>Running Back</h3>' + ''.join(f'<h4>Running Back {i} | CAR</h4><p>FAAB Advice:</p><p>Base League (10-12 team):</p><li>Standard: 17.5%</li><li>Half: 10%</li><li>Full: 7.5%</li><p>Large League (14-16 team):</p><li>Standard: 40%</li><li>Half: 22.5%</li><li>Full: 15%</li><p>Guillotine: No Bid OR Minimum Bid Only</p>' for i in range(2))
+        html += '<h3>Wide Receiver</h3><script type="application/json">{"premium":"Hidden Player | TB", "FAAB":"90%"}</script>'
+        rows = current.fantasylife_bids(waiver.Page(html),15)
+        self.assertEqual(len(rows),5)
+        self.assertEqual((rows[0]['bid']['low'],rows[0]['bid']['tier']),(32.5,'Base League (10-12 team) · 1QB'))
+        rb=rows[3]['bid']
+        self.assertEqual((rb['low'],rb['tier'],rb['budgetBasis']),(7.5,'Base League (10-12 team) · Full PPR','unspecified'))
+        self.assertEqual([(b['tier'],b['low']) for b in rb['alternatives']],[(f'{size} · {fmt}',value) for size,fmt,value in [
+            ('Base League (10-12 team)','Standard',17.5),('Base League (10-12 team)','Half PPR',10),
+            ('Large League (14-16 team)','Standard',40),('Large League (14-16 team)','Half PPR',22.5),('Large League (14-16 team)','Full PPR',15)]])
+        self.assertFalse(any(b['tier']=='Guillotine' for r in rows for b in r['bid']['alternatives']))
+        for broken in [html.replace('1QB: 32.5%','1QB: about 33%'),html.replace(' | IND',' | ZZZ'),
+                       html.replace('Guillotine: No Bid</p>','Guillotine: Unknown</p>'),html.replace('<li>Full: 7.5%</li>','')]:
+            with self.subTest(broken=broken),self.assertRaises(ValueError):
+                current.fantasylife_bids(waiver.Page(broken),15)
+
     def test_blitz_article_order_is_not_a_rank_widget_or_positional_order(self):
         headings = ['1. Kaelon Black, RB (SF)', '2. Caleb Douglas, WR (MIA)',
                     '3. Chig Okonkwo, TE (WAS)', '4. Seth McGowan, RB (IND)',

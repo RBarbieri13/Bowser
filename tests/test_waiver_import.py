@@ -12,6 +12,22 @@ spec=importlib.util.spec_from_file_location('waiver_import',ROOT/'scripts/import
 w=importlib.util.module_from_spec(spec);spec.loader.exec_module(w)
 
 class WaiverImportTests(unittest.TestCase):
+    def test_rotoballer_explicit_shared_range_requires_both_names_and_same_team(self):
+        html = '<h3>Kaytron Allen (RB, MIA) - 1% rostered</h3><h3>Jaylen Wright (RB, MIA) - 12% rostered</h3><p>FAAB Bid: 5-8% (Would choose Allen in non- and half-PPR, Wright in full-PPR)</p><p>Aggressive Bid: 8-12%</p><p>Desperation Bid: 12-16%</p>'
+        padding = ''.join(f'<h3>Other {i} (WR, TEN) - 10% rostered</h3><p>FAAB Bid: 1-2%</p>' for i in range(15))
+        rows = w.parse_rotoballer_faab(w.Page(html+padding))
+        self.assertEqual([r['name'] for r in rows[:2]],['Kaytron Allen','Jaylen Wright'])
+        for row in rows[:2]:
+            self.assertEqual((row['bid']['low'],row['bid']['high']),(5,8))
+            self.assertIn('Wright in full-PPR',row['bid']['sourceText'])
+            self.assertEqual([(b['low'],b['high']) for b in row['bid']['alternatives']],[(8,12),(12,16)])
+        self.assertNotIn('alternatives',rows[2]['bid'])
+        for broken in [html.replace('(RB, MIA) - 12%', '(RB, TEN) - 12%'),
+                       html.replace('Wright in full-PPR','Someone in full-PPR'),
+                       html.replace(' (Would choose Allen in non- and half-PPR, Wright in full-PPR)','')]:
+            with self.subTest(broken=broken),self.assertRaises(ValueError):
+                w.parse_rotoballer_faab(w.Page(broken+padding))
+
     def test_nfl_hyphenated_priority_header_preserves_explicit_order_and_rejects_prose(self):
         rows = ''.join(f'<tr><td>{i}) RB Player {i}, Lions</td><td>vs. Titans</td></tr>'
                        for i in range(1, 11))
