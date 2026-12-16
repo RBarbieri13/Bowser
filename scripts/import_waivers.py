@@ -283,9 +283,12 @@ def parse_rotoballer_faab(page):
             primary = bid(mixed[1], tier=tier + ' (PPR)')
             primary['alternatives'] = [bid(mixed[2], tier=tier + ' (half-PPR)')]
             return primary
+        shared = re.fullmatch(r'(\d+(?:\.\d+)?(?:\s*[-–]\s*\d+(?:\.\d+)?)?)%\s*\((Would choose .+)\)', value)
+        if shared:
+            return {**bid(shared[1], tier=tier), 'sourceText': value}
         return bid(value, tier=tier)
 
-    rows=[];pending=[];last=[]
+    rows=[];pending=[];last=[];shared_group=False
     for line in page.lines:
         m=re.fullmatch(r'(.+?) \((QB|RB|WR|TE), ([A-Z]+)\) - \d+% rostered',line)
         if m:
@@ -303,12 +306,18 @@ def parse_rotoballer_faab(page):
                 if not pending:
                     last=[]
                     continue
+                shared_group = (len(pending)==2 and len(values)==1
+                    and len({(p['team'],p['position']) for p in pending})==1
+                    and '(Would choose ' in values[0]
+                    and all(p['name'].split()[-1] in values[0] for p in pending))
+                if shared_group:values*=len(pending)
                 if len(pending)!=len(values):raise ValueError('RotoBaller grouped bids no longer align with player headings')
                 last=[]
                 for player,value in zip(pending,values):
                     row=dict(player,bid=price(value,'base'));rows.append(row);last.append(row)
                 pending=[]
             elif last:
+                if shared_group and len(values)==1:values*=len(last)
                 if len(last)!=len(values):raise ValueError('RotoBaller alternate tiers no longer align')
                 for row,value in zip(last,values):row['bid'].setdefault('alternatives',[]).append(price(value,b[1]))
         elif pending: # Player headings must be contiguous and immediately followed by prices.
