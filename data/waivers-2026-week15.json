@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "waiverWeek": 15,
-  "capturedAt": "2026-12-16T16:56:37.541036+00:00",
+  "capturedAt": "2026-12-21T15:40:32.145622+00:00",
   "sources": [
     {
       "id": "fantasypros",
@@ -11,20 +11,20 @@
       "faabCount": 25,
       "publishedAt": "2026-12-16",
       "coverageNote": "Public PPR preview; bids use the publisher’s $100 reference.",
-      "capturedAt": "2026-12-16T16:54:20.219672+00:00",
+      "capturedAt": "2026-12-21T15:40:22.295421+00:00",
       "evidence": [
         {
           "url": "https://www.fantasypros.com/nfl/rankings/?scoring=PPR&type=waiver",
-          "sha256": "b8659b86dc502c93d3fdca82ff8ddf359844ccb7c86f81bcd0609bcfc6b9a64f",
+          "sha256": "02eaed233af5dca078641a6afcfdbe3d79a183e3acd6db4bc47e26da433fab61",
           "datePublished": "2026-12-16",
-          "capturedAt": "2026-12-16T16:54:19.676205+00:00"
+          "capturedAt": "2026-12-21T15:40:21.883258+00:00"
         },
         {
           "url": "https://www.fantasypros.com/2026/12/fantasy-football-waiver-wire-advice-players-to-add-stash-drop-week-15-2026/",
-          "sha256": "b7fddc8b57e8868dc7dc17e4e4ae35a2e280b7b16962af6109942a455629cea4",
+          "sha256": "af915126cbdd3e99091bc0440cc94abbc4b9d663707f6f25e381609b1f08c1c1",
           "datePublished": "2026-12-15T12:16:28+00:00",
           "dateModified": "2026-12-16T14:16:47+00:00",
-          "capturedAt": "2026-12-16T16:54:20.219672+00:00"
+          "capturedAt": "2026-12-21T15:40:22.295421+00:00"
         }
       ],
       "rankUrl": "https://www.fantasypros.com/nfl/rankings/?scoring=PPR&type=waiver",
@@ -40,21 +40,21 @@
       "faabCount": 19,
       "publishedAt": "2026-12-15T00:05:13-05:00",
       "coverageNote": "Overall priority normalized by position; bid tiers retain source units.",
-      "capturedAt": "2026-12-16T16:54:20.861788+00:00",
+      "capturedAt": "2026-12-21T15:40:22.988485+00:00",
       "evidence": [
         {
           "url": "https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-15-2026/2020893",
-          "sha256": "694e355b866694f4752c465bcbc62b1939d57a2a87e6d78f3ccdd073f9d97e25",
+          "sha256": "e33f1265fd6022c821ea5f48429cf86fa92a904a83025440b2d70fb5dc11171e",
           "datePublished": "2026-12-15T00:05:13-05:00",
           "dateModified": "2026-12-16T10:27:51-05:00",
-          "capturedAt": "2026-12-16T16:54:20.595990+00:00"
+          "capturedAt": "2026-12-21T15:40:22.754854+00:00"
         },
         {
           "url": "https://www.rotoballer.com/faab-waiver-wire-advice-week-15-fantasy-pickups-2026/2021620",
-          "sha256": "5e80328428f5441a9334728a2236f7ddcd659f4c4d10c548fe6b7914ebd78039",
+          "sha256": "858d1b598a2714641f7bc160eb55d93c433666b6174c5e972161ef2312ccd0ba",
           "datePublished": "2026-12-15T14:05:57-05:00",
           "dateModified": "2026-12-15T22:15:49-05:00",
-          "capturedAt": "2026-12-16T16:54:20.861788+00:00"
+          "capturedAt": "2026-12-21T15:40:22.988485+00:00"
         }
       ],
       "rankUrl": "https://www.rotoballer.com/waiver-wire-rankings-fantasy-football-week-15-2026/2020893",
@@ -69,13 +69,13 @@
       "faabCount": 6,
       "publishedAt": "2026-12-14",
       "coverageNote": "Percent of annual FAAB.",
-      "capturedAt": "2026-12-16T16:54:21.724982+00:00",
+      "capturedAt": "2026-12-21T15:40:25.084897+00:00",
       "evidence": [
         {
           "url": "https://www.footballguys.com/article/2026-email-feature-top-waiver-wire-pickups-week15",
-          "sha256": "f82ba80876c4f1b0416d8e8faecb24232acbecce292f43c5aa9daa1c7692b039",
+          "sha256": "965c73e77d84f3748b604bcdbada5f0487d78b799f17c5229a8fd9d91688c51e",
           "datePublished": "2026-12-14",
-          "capturedAt": "2026-12-16T16:54:21.724982+00:00"
+          "capturedAt": "2026-12-21T15:40:25.084897+00:00"
         }
       ],
       "faabUrl": "https://www.footballguys.com/article/2026-email-feature-top-waiver-wire-pickups-week15"
@@ -88,14 +88,14 @@
       "faabCount": 0,
       "publishedAt": "2026-12-14T16:01:48.719Z",
       "coverageNote": "Published overall waiver priorities, normalized by position.",
-      "capturedAt": "2026-12-16T16:54:22.983268+00:00",
+      "capturedAt": "2026-12-21T15:40:25.841027+00:00",
       "evidence": [
         {
           "url": "https://amp.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
-          "sha256": "ee44707ebcea037f1591d72c9f887775d8a8bfcbdebb119f1fc169d1f2fb656a",
+          "sha256": "b86107ac1df041bf0433273d29db565baa1990bcffc43a95c479c4672d5495a0",
           "datePublished": "2026-12-14T16:01:48.719Z",
           "dateModified": "2026-12-14T16:30:21.637Z",
-          "capturedAt": "2026-12-16T16:54:22.983268+00:00"
+          "capturedAt": "2026-12-21T15:40:25.841027+00:00"
         }
       ],
       "rankUrl": "https://amp.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-15-qb-cam-ward-wr-ted-hurst-iii-among-top-15-targets",
@@ -109,14 +109,14 @@
       "faabCount": 0,
       "publishedAt": "2026-12-14T18:18:50-06:00",
       "coverageNote": "Current article has unnumbered recommendations, not numeric ranks; excluded from ranking publisher counts.",
-      "capturedAt": "2026-12-16T16:54:23.452192+00:00",
+      "capturedAt": "2026-12-21T15:40:27.628098+00:00",
       "evidence": [
         {
           "url": "https://blitzsportsmedia.com/fantasy-football-waiver-wire-wk15-26/",
-          "sha256": "69d3076a382b365509ec33295908bff30a0dedbf22efdc3cf31b525c2b5464b2",
+          "sha256": "e1c1887fd83fb1bd2a6b34acd04abd89ad51cf556f5d79c1a0d52e5666a087c6",
           "datePublished": "2026-12-14T18:18:50-06:00",
           "dateModified": "2026-12-15T09:05:06-06:00",
-          "capturedAt": "2026-12-16T16:54:23.452192+00:00"
+          "capturedAt": "2026-12-21T15:40:27.628098+00:00"
         }
       ],
       "rankUrl": "https://blitzsportsmedia.com/fantasy-football-waiver-wire-wk15-26/",
@@ -130,14 +130,14 @@
       "faabCount": 0,
       "publishedAt": "2026-12-15T17:03:00+00:00",
       "coverageNote": "Explicit positional add order; remaining FAAB and format-specific tiers. Ambiguous operator-plus-range phrases are omitted.",
-      "capturedAt": "2026-12-16T16:54:24.212854+00:00",
+      "capturedAt": "2026-12-21T15:40:29.199176+00:00",
       "evidence": [
         {
           "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/",
-          "sha256": "8950e564e716f3688e0efbdb31377ee91d63cec9a05b9d58b23939a8fbbd80a0",
+          "sha256": "d6716ab82638651c986e18b785f2ac9fd1df4854869f4abedccdf9bdf3f530d8",
           "datePublished": "2026-12-15T17:03:00+00:00",
           "dateModified": "2026-12-16T10:53:39+00:00",
-          "capturedAt": "2026-12-16T16:54:24.212854+00:00"
+          "capturedAt": "2026-12-21T15:40:29.199176+00:00"
         }
       ],
       "rankUrl": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-waiver-wire-targets/",
@@ -152,14 +152,14 @@
       "faabCount": 0,
       "publishedAt": "2026-12-15T16:12:18+00:00",
       "coverageNote": "Current playoff article has unnumbered selections and no numeric FAAB; ownership percentages are excluded from both publisher counts.",
-      "capturedAt": "2026-12-16T16:54:24.453708+00:00",
+      "capturedAt": "2026-12-21T15:40:29.650444+00:00",
       "evidence": [
         {
           "url": "https://www.playerprofiler.com/article/week-15-waiver-wire-top-fantasy-football-pickups-2026/",
-          "sha256": "80f23fa7b25d5bdfc51fb1c41f528d9647de62db05faf03edfad77c21036f27f",
+          "sha256": "d197b4df7c0bd68a0b15401c15faaf239c63e3b699cc1ca7fa40470d6fc245b9",
           "datePublished": "2026-12-15T16:12:18+00:00",
           "dateModified": "2026-12-15T18:06:30+00:00",
-          "capturedAt": "2026-12-16T16:54:24.453708+00:00"
+          "capturedAt": "2026-12-21T15:40:29.650444+00:00"
         }
       ],
       "faabUrl": "https://www.playerprofiler.com/article/week-15-waiver-wire-top-fantasy-football-pickups-2026/"
@@ -172,14 +172,14 @@
       "faabCount": 0,
       "publishedAt": "2026-12-15T17:01:31-05:00",
       "coverageNote": "Explicit numbered positional waiver priorities only; Watch List and Deep Cuts are not ranked.",
-      "capturedAt": "2026-12-16T16:54:25.288241+00:00",
+      "capturedAt": "2026-12-21T15:40:30.910124+00:00",
       "evidence": [
         {
           "url": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-15-2026/",
-          "sha256": "9ae6dd1f4c304ba9399583aeb9ad1dfe0991aa1f245a70b209a356a4e2b7f937",
+          "sha256": "0635388ca66d8558037c4ceadd5a3b9136afc64293097f1c341491c60d289d73",
           "datePublished": "2026-12-15T17:01:31-05:00",
           "dateModified": "2026-12-15T23:01:30-05:00",
-          "capturedAt": "2026-12-16T16:54:25.288241+00:00"
+          "capturedAt": "2026-12-21T15:40:30.910124+00:00"
         }
       ],
       "rankUrl": "https://www.sharpfootballanalysis.com/fantasy/nfl-waiver-wire-pickups-week-15-2026/",
@@ -193,14 +193,14 @@
       "faabCount": 12,
       "publishedAt": "2026-12-15T09:04:21-05:00",
       "coverageNote": "Source-native FAAB percent ranges; budget basis unspecified. Qualitative waiver priority is not a numeric rank.",
-      "capturedAt": "2026-12-16T16:56:37.206019+00:00",
+      "capturedAt": "2026-12-21T15:40:31.414115+00:00",
       "evidence": [
         {
           "url": "https://www.fantasyalarm.com/articles/nfl/fantasy-football-waiver-wire/2026-fantasy-football-waiver-wire-week-15-anthony-richardson-pat-bryant-top-picks/199991",
-          "sha256": "c9f5d9921d93cac524de99e651034c8deaae4198e32621644ed604415fc8e17f",
+          "sha256": "9a752189c8a290a0abbd532b00a67e55d5b02928a8a619a0d640d7aaa9fb1fd0",
           "datePublished": "2026-12-15T09:04:21-05:00",
           "dateModified": "2026-12-15T11:10:28-05:00",
-          "capturedAt": "2026-12-16T16:56:37.206019+00:00"
+          "capturedAt": "2026-12-21T15:40:31.414115+00:00"
         }
       ],
       "faabUrl": "https://www.fantasyalarm.com/articles/nfl/fantasy-football-waiver-wire/2026-fantasy-football-waiver-wire-week-15-anthony-richardson-pat-bryant-top-picks/199991"
@@ -213,14 +213,14 @@
       "faabCount": 5,
       "publishedAt": "2026-12-15T04:45:40Z",
       "coverageNote": "Public preview only. Native percent bids retain league-size, scoring and QB-format tiers; budget basis unspecified. Premium sections are unavailable.",
-      "capturedAt": "2026-12-16T16:56:37.541036+00:00",
+      "capturedAt": "2026-12-21T15:40:32.145622+00:00",
       "evidence": [
         {
           "url": "https://www.fantasylife.com/articles/fantasy/waiver-wire-pickups-faab-advice-for-week-15",
-          "sha256": "33aa82f302d733f2f83a7413e7912bba7a6f33756ba60e4782fbda47103853bd",
+          "sha256": "bce2a248dfb71c5bbe065cdbf2f073b4f0bdf92d8743046bb4f74c71f8ffbe9c",
           "datePublished": "2026-12-15T04:45:40Z",
           "dateModified": "2026-12-15T19:10:30Z",
-          "capturedAt": "2026-12-16T16:56:37.541036+00:00"
+          "capturedAt": "2026-12-21T15:40:32.145622+00:00"
         }
       ],
       "faabUrl": "https://www.fantasylife.com/articles/fantasy/waiver-wire-pickups-faab-advice-for-week-15"
@@ -254,9 +254,9 @@
       "rankings": {
         "fantasypros": {
           "scope": "position",
-          "rank": 2,
+          "rank": 1,
           "method": "within-position ordinal of published overall waiver priority",
-          "overallRank": 4
+          "overallRank": 2
         },
         "rotoballer": {
           "scope": "position",
@@ -310,9 +310,9 @@
       "rankings": {
         "fantasypros": {
           "scope": "position",
-          "rank": 1,
+          "rank": 2,
           "method": "within-position ordinal of published overall waiver priority",
-          "overallRank": 2
+          "overallRank": 4
         },
         "rotoballer": {
           "scope": "position",
