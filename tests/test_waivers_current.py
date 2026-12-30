@@ -17,6 +17,41 @@ class CurrentWaivers(unittest.TestCase):
         self.assertEqual(current.playerprofiler_bids(waiver.Page(html), 15), [])
         with self.assertRaises(ValueError):
             current.playerprofiler_bids(waiver.Page(html+'<p>Player | $5-10</p>'), 15)
+        revised = html.replace('top three players at each position',
+                               'top players at each position who are rostered in fewer than 50% of leagues')
+        self.assertEqual(current.playerprofiler_bids(waiver.Page(revised), 17), [])
+        with self.assertRaises(ValueError):
+            current.playerprofiler_bids(waiver.Page(revised+'<p>Player | $5-10</p>'), 17)
+
+    def test_fantasyalarm_plain_tight_end_heading_retains_priced_identity(self):
+        sections = [('Quarterbacks','Indianapolis Colts'), ('Running Backs','Miami Dolphins'),
+                    ('Wide Receivers','Denver Broncos'), ('Tight End','Dallas Cowboys')]
+        html = ''.join(f'<h2>NFL Week 17 Waiver Wire {section}</h2>'
+                       + ''.join(f'<h3>Player {section} {i} - {team}, Yahoo: 16% | ESPN: 12% | Sleeper: 17%</h3><p>FAAB: 5-10%</p>' for i in range(2))
+                       for section,team in sections)
+        html += '<h2>NFL Week 17 Waiver DST</h2><h3>Buffalo Bills DST, Yahoo: 20% | ESPN: 30% | Sleeper: 40%</h3><p>FAAB: 0-5%</p>'
+        rows = current.fantasyalarm_bids(waiver.Page(html),17)
+        self.assertEqual([(r['team'],r['position']) for r in rows[6:8]],[('DAL','TE'),('DAL','TE')])
+        self.assertTrue(all((r['bid']['low'],r['bid']['high'])==(5,10) for r in rows[:8]))
+
+    def test_fantasylife_hyphenated_one_qb_and_superflex_only_keep_native_tiers(self):
+        html = '<h3>Quarterback</h3><h4>Base Quarterback | NO</h4><p>FAAB Advice:</p><p>Base League (10-12 team):</p><p>1-QB: 25%</p><p>Superflex: 85%</p><p>Guillotine: 3%</p>'
+        html += ''.join(f'<h4>Superflex Quarterback {i} | PIT (Superflex Only)</h4><p>FAAB Advice:</p><p>Base League (10-12 team):</p><p>1-QB: No Bid</p><p>Superflex: 32.5%</p><p>Large League (14-16 team):</p><p>1-QB: No Bid</p><p>Superflex: 35%</p><p>Guillotine: No Bid</p>' for i in range(2))
+        html += '<h3>Running Back</h3>' + ''.join(f'<h4>Running Back {i} | CAR</h4><p>FAAB Advice:</p><p>Base League (10-12 team):</p><p>Full: 15%</p><p>Guillotine: No Bid</p>' for i in range(2))
+        rows=current.fantasylife_bids(waiver.Page(html),17)
+        self.assertEqual((rows[0]['bid']['low'],rows[0]['bid']['tier']),(25,'Base League (10-12 team) · 1QB'))
+        self.assertEqual((rows[1]['bid']['low'],rows[1]['bid']['tier']),(32.5,'Base League (10-12 team) · Superflex'))
+        self.assertIn('1-QB: No Bid',rows[1]['bid']['sourceText'])
+        self.assertEqual(rows[1]['bid']['alternatives'][0]['low'],35)
+        self.assertFalse(any(b['low']==0 for r in rows for b in [r['bid']]+r['bid'].get('alternatives',[])))
+        for broken in [html.replace('(Superflex Only)','(Dynasty Only)'),
+                       html.replace('1-QB: No Bid','1-QB: about 10%'),
+                       html.replace('<p>1-QB: No Bid</p>',''),
+                       html.replace('1-QB: No Bid','1-QB: 10%'),
+                       html.replace('Superflex: 32.5%','Superflex: unknown'),
+                       html.replace('PIT (Superflex Only)','ZZZ (Superflex Only)')]:
+            with self.subTest(broken=broken),self.assertRaises(ValueError):
+                current.fantasylife_bids(waiver.Page(broken),17)
 
     def test_fantasyalarm_native_prices_exclude_ownership_and_unpriced_players(self):
         sections = [('Quarterbacks','QB','Indianapolis Colts'), ('Running Backs','RB','Miami Dolphins'),
