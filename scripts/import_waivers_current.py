@@ -25,7 +25,7 @@ SOURCES = {
     'playerprofiler': ('PlayerProfiler', None, 'playerprofiler', 'Published dollar ranges for a $100 reference budget; PPR, six-point passing TDs. Bench-depth tiers remain separate; article order is not a ranking.'),
     'sharp': ('Sharp Football Analysis', 'sharp', None, 'Explicit numbered positional waiver priorities only; Watch List and Deep Cuts are not ranked.'),
     'fantasyalarm': ('FantasyAlarm', None, 'fantasyalarm', 'Source-native FAAB percent ranges; budget basis unspecified. Qualitative waiver priority is not a numeric rank.'),
-    'fantasylife': ('FantasyLife', None, 'fantasylife', 'Public preview only. Native percent bids retain league-size, scoring and QB-format tiers; budget basis unspecified. Premium sections are unavailable.'),
+    'fantasylife': ('FantasyLife', None, 'fantasylife', 'Public preview only. Native percent bids retain league-size, scoring and QB-format tiers; explicitly Superflex-only players keep that qualification and qualitative one-QB No Bid is unavailable, never zero. Budget basis unspecified. Premium sections are unavailable.'),
 }
 
 PUBLISHER_HOSTS = {
@@ -291,7 +291,8 @@ def reviewed_cbs_bids(page, ranks, bids, week):
 
 def playerprofiler_bids(page, week):
     content = ' '.join(page.lines)
-    if ('top three players at each position' in content
+    if (any(phrase in content for phrase in ('top three players at each position',
+                                             'top players at each position who are rostered in fewer than 50% of leagues'))
             and not re.search(r'\$\s*\d|\d+(?:-\d+)?% of (?:remaining|annual) FAAB',
                               re.sub(r'\$\d+(?:\.\d+)? per month', '', content))):
         # The playoff edition replaces priced tiers with unnumbered selections.
@@ -324,7 +325,7 @@ def playerprofiler_bids(page, week):
 
 def fantasyalarm_bids(page, week):
     positions = {'Quarterbacks':'QB', 'Running Backs':'RB', 'Wide Receivers':'WR',
-                 'and Yin & Yang Tight End':'TE', 'DST':'DST', 'K':'K'}
+                 'and Yin & Yang Tight End':'TE', 'Tight End':'TE', 'DST':'DST', 'K':'K'}
     pos = player = None
     rows, sections = [], set()
     for line in page.lines:
@@ -355,32 +356,50 @@ def fantasyalarm_bids(page, week):
 
 def fantasylife_bids(page, week):
     pos = player = league = None
+    superflex_only = False
+    no_bid_leagues = set()
     active = False
     rows, tiers = [], []
     positions = {'Quarterback':'QB','Running Back':'RB','Wide Receiver':'WR','Tight End':'TE'}
     def finish():
         if not player:return
-        primary = next((b for b in tiers if b['tier']=='Base League (10-12 team) · '+('1QB' if player['position']=='QB' else 'Full PPR')), None)
+        fmt = 'Superflex' if superflex_only else '1QB' if player['position']=='QB' else 'Full PPR'
+        primary = next((b for b in tiers if b['tier']=='Base League (10-12 team) · '+fmt), None)
         if not primary:raise ValueError('FantasyLife public player missing base format bid')
+        if superflex_only and no_bid_leagues != {b['tier'].split(' · ')[0] for b in tiers
+                                                 if b['tier'].endswith(' · Superflex')}:
+            raise ValueError('Superflex-only advice needs observed one-QB No Bid in each priced league')
         value = dict(primary)
+        if superflex_only:
+            value['sourceText'] = 'Superflex Only; 1-QB: No Bid; ' + primary['sourceText']
         value['alternatives'] = [b for b in tiers if b is not primary]
         rows.append({**player,'bid':value})
     for line in page.lines:
         if line in positions:
             finish();player=None;tiers=[];active=False;league=None;pos=positions[line]
             continue
-        identity = re.fullmatch(r'(.+) \| ([A-Z]{2,3})',line)
+        identity = re.fullmatch(r'(.+) \| ([A-Z]{2,3})( \(Superflex Only\))?',line)
         if identity and pos:
             finish();team=waiver.team_key(identity[2])
             if not team:raise ValueError('Unknown FantasyLife publisher team')
-            player={'name':identity[1],'team':team,'position':pos};tiers=[];active=False;league=None
+            if identity[3] and pos!='QB':raise ValueError('Superflex-only label on a non-quarterback')
+            player={'name':identity[1],'team':team,'position':pos};tiers=[];active=False;league=None;no_bid_leagues=set()
+            superflex_only=bool(identity[3])
+        elif pos and re.fullmatch(r'.+ \| [A-Z]{2,3}.*',line):
+            raise ValueError('Unknown FantasyLife player qualification')
         elif line=='FAAB Advice:' and player:active=True
         elif active and line in {'Base League (10-12 team):','Large League (14-16 team):'}:
             league=line[:-1]
-        elif active and re.match(r'^(1QB|Superflex|Standard|Half|Full):',line):
-            native=re.fullmatch(r'(1QB|Superflex|Standard|Half|Full): (\d+(?:\.\d+)?)%',line)
+        elif active and re.match(r'^(1-?QB|Superflex|Standard|Half|Full):',line):
+            if superflex_only and line in {'1-QB: No Bid','1QB: No Bid'}:
+                if not league:raise ValueError('Qualitative one-QB advice lacks league size')
+                no_bid_leagues.add(league)
+                continue
+            native=re.fullmatch(r'(1-?QB|Superflex|Standard|Half|Full): (\d+(?:\.\d+)?)%',line)
             if not native or not league:raise ValueError('Invalid FantasyLife format-specific price')
-            fmt={'Full':'Full PPR','Half':'Half PPR'}.get(native[1],native[1])
+            if superflex_only and native[1] in {'1QB','1-QB'}:
+                raise ValueError('Numeric one-QB bid contradicts Superflex-only qualification')
+            fmt={'Full':'Full PPR','Half':'Half PPR','1-QB':'1QB'}.get(native[1],native[1])
             tiers.append({**waiver.bid(native[2],tier=league+' · '+fmt),'sourceText':line})
         elif active and line.startswith('Guillotine:'):
             native=re.fullmatch(r'Guillotine: (\d+(?:\.\d+)?)%',line)
